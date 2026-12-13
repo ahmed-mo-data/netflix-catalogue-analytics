@@ -1,0 +1,60 @@
+<!doctype html><html dir="ltr" lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url("assets/fonts/BebasNeue-Regular.ttf")}
+@font-face{font-family:InterX;src:url("assets/fonts/Inter.ttf")}
+@font-face{font-family:PlexAR;src:url("assets/fonts/IBMPlexSansArabic-Regular.ttf")}
+@font-face{font-family:PlexAR;font-weight:700;src:url("assets/fonts/IBMPlexSansArabic-Bold.ttf")}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0B0B0F;--panel:#12151C;--line:#20242E;--ink:#E9EBF2;--mute:#7E8698;--red:#E50914;--gold:#F5C518;--teal:#46D9C4}
+body{width:1600px;height:900px;background:var(--bg);color:var(--ink);font-family:InterX,sans-serif;
+ background-image:radial-gradient(1200px 500px at 12% -10%, #1A0A0E 0%, rgba(11,11,15,0) 60%);overflow:hidden}
+.wrap{padding:22px 30px 16px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:14px}
+.brand{display:flex;align-items:baseline;gap:14px}
+.brand h1{font-family:Bebas;font-size:46px;letter-spacing:1.5px;line-height:.95;color:#fff}
+.brand h1 span{color:var(--red)}
+.brand .ar{font-family:PlexAR;font-size:15px;color:#AEB5C4;direction:rtl}
+.meta{text-align:right;font-size:11.5px;color:var(--mute);letter-spacing:.6px;text-transform:uppercase}
+.meta b{color:var(--ink);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;left:0;top:0;height:3px;width:44px;background:var(--red)}
+.card.g:after{background:var(--gold)}.card.t:after{background:var(--teal)}
+.card .lab{font-size:10.5px;letter-spacing:1.2px;color:var(--mute);text-transform:uppercase}
+.card .num{font-family:Bebas;font-size:46px;line-height:1;margin:6px 0 3px;letter-spacing:.5px}
+.card .sub{font-size:11.5px;color:#98A0B2}
+.card .ar{font-family:PlexAR;font-size:12px;color:#8A91A3;direction:rtl;text-align:right}
+.grid{display:grid;grid-template-columns:2.05fr 1fr;gap:14px;margin-top:14px}
+.grid2{display:grid;grid-template-columns:1.05fr 1.05fr 1fr;gap:14px;margin-top:14px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px 8px}
+.panel h2{font-size:11px;letter-spacing:1.3px;color:var(--mute);text-transform:uppercase;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.panel h2 .ar{font-family:PlexAR;font-size:11.5px;letter-spacing:0;text-transform:none;color:#8A91A3;direction:rtl}
+.panel img{width:100%;display:block;margin-top:6px;object-fit:contain}
+.hero img{height:252px!important}
+.side img{height:252px!important}
+.grid2 .panel img{height:158px!important}
+.hero img{margin-top:2px}
+.foot{display:flex;justify-content:space-between;margin-top:10px;font-size:10.5px;color:#5F6778;letter-spacing:.4px}
+.foot .ar{font-family:PlexAR;direction:rtl;font-size:11px}
+</style></head><body><div class="wrap">
+ <div class="top">
+  <div class="brand"><h1>NETFLIX <span>CATALOGUE</span></h1><div class="ar">تحليل كتالوج نتفليكس: 7,787 عنوانًا</div></div>
+  <div class="meta">Snapshot to <b>16 Jan 2021</b> &nbsp;·&nbsp; <b>7,787</b> titles &nbsp;·&nbsp; <b>117</b> countries &nbsp;·&nbsp; <b>42</b> genres</div>
+ </div>
+ <div class="kpis">
+  <div class="card"><div class="lab">Titles in catalogue</div><div class="num">7,787</div><div class="sub">5,377 movies · 2,410 TV shows</div><div class="ar">إجمالي العناوين</div></div>
+  <div class="card g"><div class="lab">Movies share</div><div class="num">69%</div><div class="sub">median runtime 98 min</div><div class="ar">نسبة الأفلام</div></div>
+  <div class="card"><div class="lab">Peak year added</div><div class="num">2,153</div><div class="sub">2019 · 2020 nearly flat at 2,009</div><div class="ar">أعلى سنة إضافة</div></div>
+  <div class="card t"><div class="lab">Mature audience</div><div class="num">36.8%</div><div class="sub">TV-MA · 2,863 titles</div><div class="ar">تصنيف TV-MA</div></div>
+ </div>
+ <div class="grid">
+  <div class="panel hero"><h2>Titles added per year <span style="color:#5F6778;text-transform:none;letter-spacing:0;font-size:10.5px">2021 partial · to 16 Jan</span> <span class="ar">العناوين المضافة سنويًا</span></h2><img src="figures/growth.png"></div>
+  <div class="panel side"><h2>Age rating mix <span class="ar">التصنيف العمري</span></h2><img src="figures/ratings.png"></div>
+ </div>
+ <div class="grid2">
+  <div class="panel"><h2>Top genres <span class="ar">أهم الأنواع</span></h2><img src="figures/genres.png"></div>
+  <div class="panel"><h2>Top producing countries <span class="ar">أكبر الدول</span></h2><img src="figures/countries.png"></div>
+  <div class="panel"><h2>Movie runtime <span class="ar">مدد الأفلام</span></h2><img src="figures/runtime.png">
+   <div style="margin-top:10px;font-size:11px;color:#8A91A3;line-height:1.5">Half of the catalogue runs 86–114 min.<br><span style="font-family:PlexAR;direction:rtl;display:block">نصف الأفلام بين 86 و114 دقيقة.</span></div></div>
+ </div>
+ <div class="foot"><div>Source: public Netflix titles catalogue (Kaggle netflix-shows) · CC0 snapshot · our own analysis, not a Netflix product</div><div class="ar">تحليل من إعدادنا على بيانات عامة · Analyst Com</div></div>
+</div></body></html>
